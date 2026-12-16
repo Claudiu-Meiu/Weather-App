@@ -1,7 +1,7 @@
 services:
-  frontend:
+  app:
     build:
       context: .
     restart: always
-    ports:
-      - "32781:80"
+    expose:
+      - "80"
